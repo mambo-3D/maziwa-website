@@ -73,9 +73,9 @@ nav a:hover {
 }
 
 .hero-brand-mark {
-    width: 132px;
-    height: 132px;
-    margin-bottom: 30px;
+    width: 88px;
+    height: 88px;
+    margin-bottom: 22px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -261,9 +261,9 @@ footer p {
     }
 
     .hero-brand-mark {
-        width: 104px;
-        height: 104px;
-        margin-bottom: 24px;
+        width: 68px;
+        height: 68px;
+        margin-bottom: 18px;
     }
 
     .hero {
