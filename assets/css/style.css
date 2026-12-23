@@ -72,8 +72,25 @@ nav a:hover {
     padding: 8px 16px;
 }
 
+.hero-brand-mark {
+    width: 132px;
+    height: 132px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-brand-mark img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.35));
+}
+
 .hero {
-    padding: 140px 12% 120px;
+    padding: 110px 12% 120px;
     min-height: 650px;
     display: flex;
     flex-direction: column;
@@ -243,8 +260,14 @@ footer p {
         gap: 15px;
     }
 
+    .hero-brand-mark {
+        width: 104px;
+        height: 104px;
+        margin-bottom: 24px;
+    }
+
     .hero {
-        padding: 90px 7%;
+        padding: 80px 7%;
         min-height: 550px;
     }
 
