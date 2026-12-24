@@ -50,7 +50,13 @@ maziwa-website/
 ├── business-event-intelligence.html
 ├── LICENSE
 ├── CONTRIBUTING.md
+├── RELEASES.md
 ├── README.md
+├── .github/
+│   └── ISSUE_TEMPLATE/
+│       ├── config.yml
+│       ├── research-feedback.yml
+│       └── website-report.yml
 ├── robots.txt
 ├── sitemap.xml
 ├── assets/
@@ -116,6 +122,14 @@ The site uses responsive CSS layouts for smaller screens, semantic page landmark
 ## Search metadata
 
 The public pages include page-specific descriptions, canonical URLs and Open Graph metadata. The repository also includes `sitemap.xml` and `robots.txt`. Search engines decide independently when and whether to index the pages.
+
+## Releases and project status
+
+The repository does not yet have a formal published release. See [RELEASES.md](RELEASES.md) for the release criteria and versioning policy. A version tag should identify a reviewed milestone and must not imply that the research workflow is a live commercial service.
+
+## GitHub issue reporting
+
+The repository provides issue templates for website defects and research or methodology feedback. Please do not submit confidential records, personal data, credentials or material you are not authorized to share. For collaboration or code contributions, read [CONTRIBUTING.md](CONTRIBUTING.md) and contact Maziwa first.
 
 ## Contributions and enquiries
 
