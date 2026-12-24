@@ -23,7 +23,10 @@ A notice or extracted record is a research signal, not automatically proof of a 
 ## Website
 
 - Public website: https://mambo-3d.github.io/maziwa-website/
-- Sample report: https://mambo-3d.github.io/maziwa-website/research/sample-report.html
+- [About](https://mambo-3d.github.io/maziwa-website/about.html)
+- [Methodology](https://mambo-3d.github.io/maziwa-website/methodology.html)
+- [Business Event Intelligence](https://mambo-3d.github.io/maziwa-website/business-event-intelligence.html)
+- [Fictional sample report](https://mambo-3d.github.io/maziwa-website/research/sample-report.html)
 - Contact: maziwasecurity@gmail.com
 
 ## Technology
@@ -42,7 +45,20 @@ There is currently no JavaScript framework, package manager or build step.
 ```text
 maziwa-website/
 ├── index.html
+├── about.html
+├── methodology.html
+├── business-event-intelligence.html
+├── LICENSE
+├── CONTRIBUTING.md
+├── RELEASES.md
 ├── README.md
+├── .github/
+│   └── ISSUE_TEMPLATE/
+│       ├── config.yml
+│       ├── research-feedback.yml
+│       └── website-report.yml
+├── robots.txt
+├── sitemap.xml
 ├── assets/
 │   ├── css/
 │   │   └── style.css
@@ -93,10 +109,30 @@ GitHub Pages publishes updates after its deployment process completes.
 
 ## Intellectual property and reuse
 
-This repository does not currently include an open-source license. Unless a separate written permission or license applies, do not assume that the website, brand assets, research materials or other content may be copied, modified or commercially reused. Contact Maziwa to discuss permissions.
+This repository is not an open-source project. The `LICENSE` file sets out the proprietary reuse notice for original Maziwa materials, including website code, original copy, design and brand assets. No permission to copy, modify, distribute or commercially exploit those materials is granted unless Maziwa provides separate written permission.
+
+Third-party materials, public records, source documents and trademarks are not claimed as Maziwa property. They remain subject to their respective rights, terms and applicable law. Public availability does not automatically authorize bulk collection, republication or commercial reuse.
+
+For permission requests, contact **maziwasecurity@gmail.com**.
+
+## Accessibility and responsive behavior
+
+The site uses responsive CSS layouts for smaller screens, semantic page landmarks, descriptive image alternative text, keyboard-visible focus indicators and a skip link to the main content. The stylesheet also respects reduced-motion preferences. These are implementation intentions, not a claim of formal accessibility certification; pages should be checked with keyboard navigation, zoom and assistive technology as the site evolves.
+
+## Search metadata
+
+The public pages include page-specific descriptions, canonical URLs and Open Graph metadata. The repository also includes `sitemap.xml` and `robots.txt`. Search engines decide independently when and whether to index the pages.
+
+## Releases and project status
+
+The repository does not yet have a formal published release. See [RELEASES.md](RELEASES.md) for the release criteria and versioning policy. A version tag should identify a reviewed milestone and must not imply that the research workflow is a live commercial service.
+
+## GitHub issue reporting
+
+The repository provides issue templates for website defects and research or methodology feedback. Please do not submit confidential records, personal data, credentials or material you are not authorized to share. For collaboration or code contributions, read [CONTRIBUTING.md](CONTRIBUTING.md) and contact Maziwa first.
 
 ## Contributions and enquiries
 
-This is an early-stage research initiative, not currently an open-source software project. For research enquiries or permission requests, contact:
+This is an early-stage research initiative, not an open-source software project. Research discussions, source recommendations and methodological feedback may be sent by email. Code contributions are not accepted by default; any collaboration must be agreed in writing before work is submitted or reused. See [CONTRIBUTING.md](CONTRIBUTING.md) for the collaboration policy.
 
 **maziwasecurity@gmail.com**

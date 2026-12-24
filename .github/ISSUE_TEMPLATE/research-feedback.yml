@@ -1,0 +1,30 @@
+name: Research or methodology feedback
+description: Suggest a research question, source, or methodology improvement.
+title: "[Research]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include confidential information, personal data, credentials, or documents you are not authorized to share.
+  - type: textarea
+    id: topic
+    attributes:
+      label: Research area
+      description: What part of Maziwa's research does this relate to?
+      placeholder: Source provenance, event extraction, entity matching...
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback or proposal
+      description: Explain the idea, correction, or question.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public source references
+      description: Include public URLs and known access or reuse terms. Do not upload restricted records.
+    validations:
+      required: false
