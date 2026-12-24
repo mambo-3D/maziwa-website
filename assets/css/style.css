@@ -398,3 +398,9 @@ nav a[aria-current="page"] {
         font-size: 0.82rem;
     }
 }
+
+
+/* Homepage research link spacing without inline presentation styles. */
+.research-card-link {
+    margin-top: 18px;
+}
