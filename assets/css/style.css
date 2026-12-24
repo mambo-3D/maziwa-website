@@ -298,3 +298,103 @@ footer p {
     }
 }
 
+
+
+/* Accessibility: make keyboard focus visible and provide a skip link. */
+.skip-link {
+    position: absolute;
+    left: 12px;
+    top: -60px;
+    z-index: 1000;
+    padding: 10px 14px;
+    background: var(--accent);
+    color: #08120e;
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+
+/* Keep keyboard navigation as visible as pointer navigation. */
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+/* Mark the active page without relying on color alone. */
+nav a[aria-current="page"] {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 6px;
+}
+
+/* Shared layout for the additional information pages. */
+.page-hero {
+    padding: 100px 12% 90px;
+    background: radial-gradient(ellipse at 80% 20%, #1c302b 0%, transparent 45%);
+}
+
+.page-hero h1 {
+    max-width: 900px;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+.page-hero .hero-description {
+    max-width: 720px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.text-link:hover {
+    color: #d0e7d9;
+}
+
+/* Avoid forcing motion on visitors who request reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Keep new page layouts comfortable on smaller screens. */
+@media (max-width: 768px) {
+    .page-hero {
+        padding: 75px 7% 65px;
+    }
+
+    .page-hero h1 {
+        letter-spacing: -1px;
+    }
+}
+
+@media (max-width: 420px) {
+    .navbar {
+        padding: 22px 6%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 0.82rem;
+    }
+}
