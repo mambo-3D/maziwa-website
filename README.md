@@ -42,6 +42,7 @@ There is currently no JavaScript framework, package manager or build step.
 ```text
 maziwa-website/
 ├── index.html
+├── LICENSE
 ├── README.md
 ├── assets/
 │   ├── css/
@@ -93,10 +94,14 @@ GitHub Pages publishes updates after its deployment process completes.
 
 ## Intellectual property and reuse
 
-This repository does not currently include an open-source license. Unless a separate written permission or license applies, do not assume that the website, brand assets, research materials or other content may be copied, modified or commercially reused. Contact Maziwa to discuss permissions.
+This repository is not an open-source project. The `LICENSE` file sets out the proprietary reuse notice for original Maziwa materials, including website code, original copy, design and brand assets. No permission to copy, modify, distribute or commercially exploit those materials is granted unless Maziwa provides separate written permission.
+
+Third-party materials, public records, source documents and trademarks are not claimed as Maziwa property. They remain subject to their respective rights, terms and applicable law. Public availability does not automatically authorize bulk collection, republication or commercial reuse.
+
+For permission requests, contact **maziwasecurity@gmail.com**.
 
 ## Contributions and enquiries
 
-This is an early-stage research initiative, not currently an open-source software project. For research enquiries or permission requests, contact:
+This is an early-stage research initiative, not an open-source software project. Research discussions, source recommendations and methodological feedback may be sent by email. Code contributions are not accepted by default; any collaboration must be agreed in writing before work is submitted or reused.
 
 **maziwasecurity@gmail.com**
