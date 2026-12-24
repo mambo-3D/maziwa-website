@@ -390,3 +390,86 @@ nav a[aria-current="page"] {
 .research-card-link {
     margin-top: 18px;
 }
+
+
+/* Homepage pipeline: a clear, responsive visual explanation of the research workflow. */
+.pipeline-intro {
+    max-width: 720px;
+    color: var(--muted);
+    margin-bottom: 35px;
+}
+
+.pipeline-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 45px 0 22px;
+    padding: 0;
+    list-style: none;
+    counter-reset: pipeline;
+}
+
+.pipeline-stage {
+    position: relative;
+    min-height: 190px;
+    padding: 24px;
+    background: rgba(8, 13, 18, 0.48);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--accent);
+}
+
+.pipeline-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.pipeline-stage h3 {
+    margin: 18px 0 8px;
+    font-size: 1.15rem;
+}
+
+.pipeline-stage p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+.pipeline-disclaimer {
+    color: var(--muted);
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+}
+
+.pipeline-link {
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .pipeline-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pipeline-stage {
+        min-height: 175px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 420px) {
+    .pipeline-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pipeline-stage {
+        min-height: auto;
+    }
+}
