@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mambo-3d.github.io/maziwa-website/sitemap.xml
