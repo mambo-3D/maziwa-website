@@ -1,7 +1,6 @@
 name: Research or methodology feedback
 description: Suggest a research question, source, or methodology improvement.
 title: "[Research]: "
-labels: ["research-feedback"]
 body:
   - type: markdown
     attributes:
