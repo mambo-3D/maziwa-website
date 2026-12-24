@@ -23,7 +23,10 @@ A notice or extracted record is a research signal, not automatically proof of a 
 ## Website
 
 - Public website: https://mambo-3d.github.io/maziwa-website/
-- Sample report: https://mambo-3d.github.io/maziwa-website/research/sample-report.html
+- [About](https://mambo-3d.github.io/maziwa-website/about.html)
+- [Methodology](https://mambo-3d.github.io/maziwa-website/methodology.html)
+- [Business Event Intelligence](https://mambo-3d.github.io/maziwa-website/business-event-intelligence.html)
+- [Fictional sample report](https://mambo-3d.github.io/maziwa-website/research/sample-report.html)
 - Contact: maziwasecurity@gmail.com
 
 ## Technology
@@ -42,8 +45,14 @@ There is currently no JavaScript framework, package manager or build step.
 ```text
 maziwa-website/
 ├── index.html
+├── about.html
+├── methodology.html
+├── business-event-intelligence.html
 ├── LICENSE
+├── CONTRIBUTING.md
 ├── README.md
+├── robots.txt
+├── sitemap.xml
 ├── assets/
 │   ├── css/
 │   │   └── style.css
@@ -100,8 +109,16 @@ Third-party materials, public records, source documents and trademarks are not c
 
 For permission requests, contact **maziwasecurity@gmail.com**.
 
+## Accessibility and responsive behavior
+
+The site uses responsive CSS layouts for smaller screens, semantic page landmarks, descriptive image alternative text, keyboard-visible focus indicators and a skip link to the main content. The stylesheet also respects reduced-motion preferences. These are implementation intentions, not a claim of formal accessibility certification; pages should be checked with keyboard navigation, zoom and assistive technology as the site evolves.
+
+## Search metadata
+
+The public pages include page-specific descriptions, canonical URLs and Open Graph metadata. The repository also includes `sitemap.xml` and `robots.txt`. Search engines decide independently when and whether to index the pages.
+
 ## Contributions and enquiries
 
-This is an early-stage research initiative, not an open-source software project. Research discussions, source recommendations and methodological feedback may be sent by email. Code contributions are not accepted by default; any collaboration must be agreed in writing before work is submitted or reused.
+This is an early-stage research initiative, not an open-source software project. Research discussions, source recommendations and methodological feedback may be sent by email. Code contributions are not accepted by default; any collaboration must be agreed in writing before work is submitted or reused. See [CONTRIBUTING.md](CONTRIBUTING.md) for the collaboration policy.
 
 **maziwasecurity@gmail.com**
