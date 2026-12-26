@@ -3,170 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A fictional demonstration of Maziwa Intelligence's evidence-led Business Event Intelligence reporting approach.">
+    <meta name="description" content="A fictional Maziwa procurement intelligence report demonstrating source provenance, tender fields, review status and limitations.">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Fictional Sample Report | Maziwa Intelligence">
-    <meta property="og:description" content="An illustrative event record showing evidence, provenance, review status and limitations.">
+    <meta property="og:title" content="Fictional Procurement Sample | Maziwa Intelligence">
+    <meta property="og:description" content="An illustrative tender record with evidence references and verification limitations.">
     <meta property="og:url" content="https://mambo-3d.github.io/maziwa-website/research/sample-report.html">
     <meta property="og:image" content="https://mambo-3d.github.io/maziwa-website/assets/images/maziwa-logo.webp">
     <link rel="canonical" href="https://mambo-3d.github.io/maziwa-website/research/sample-report.html">
-    <title>Sample Intelligence Report | Maziwa Intelligence</title>
+    <title>Fictional Procurement Sample | Maziwa Intelligence</title>
     <style>
-        :root {
-            --bg: #080d12; --surface: #101820; --surface-2: #141f28;
-            --text: #e8edf2; --muted: #98a5b1; --accent: #b4d6c2;
-            --border: #293742; --warning: #e8c98b;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { background: var(--bg); color: var(--text); font: 16px/1.7 Arial, Helvetica, sans-serif; }
-        a { color: inherit; text-decoration: none; }
-        a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-        .skip-link { position: absolute; left: 12px; top: -60px; z-index: 1000; padding: 10px 14px; background: var(--accent); color: #08120e; font-weight: 700; }
-        .skip-link:focus { top: 12px; }
-        .wrap { width: min(1060px, 88%); margin: 0 auto; }
-        header { border-bottom: 1px solid var(--border); padding: 22px 0; }
-        .nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
-        .brand-logo-link { display: inline-flex; align-items: center; flex: 0 0 auto; line-height: 0; }
-        .brand-logo-link img { display: block; width: 64px; height: 64px; object-fit: contain; }
-        .back { color: var(--accent); font-size: .9rem; }
-        main { padding: 70px 0 90px; }
-        .eyebrow { color: var(--accent); font-size: .72rem; letter-spacing: 2.5px; margin-bottom: 18px; }
-        h1 { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.1; letter-spacing: -1.5px; max-width: 800px; }
-        .intro { color: var(--muted); max-width: 720px; margin: 22px 0 30px; }
-        .notice { border: 1px solid #695633; background: #211d15; color: var(--warning); padding: 15px 18px; margin: 28px 0 42px; font-size: .88rem; }
-        .meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 42px; }
-        .meta div, .panel { background: var(--surface); border: 1px solid var(--border); padding: 20px; }
-        .meta small, .label { display: block; color: var(--muted); font-size: .7rem; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 7px; }
-        .meta strong { font-size: .95rem; font-weight: 600; }
-        .status { color: var(--warning); }
-        section { margin-top: 42px; }
-        h2 { font-size: 1.45rem; margin-bottom: 17px; }
-        .panel p { color: var(--muted); margin-top: 8px; }
-        .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-        .fact { padding: 17px 0; border-bottom: 1px solid var(--border); }
-        .fact span { display: block; color: var(--muted); font-size: .78rem; margin-bottom: 4px; }
-        .fact strong { font-size: .96rem; font-weight: 600; }
-        .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-        .step { background: var(--surface); border-top: 2px solid var(--accent); padding: 17px; }
-        .step b { display: block; color: var(--accent); font-size: .72rem; letter-spacing: 1px; margin-bottom: 8px; }
-        .step p { color: var(--muted); font-size: .85rem; }
-        .caution { border-left: 3px solid var(--warning); padding: 4px 0 4px 18px; color: var(--muted); }
-        footer { border-top: 1px solid var(--border); padding: 30px 0; color: var(--muted); font-size: .8rem; }
-        @media (max-width: 700px) {
-            .meta, .facts { grid-template-columns: 1fr; }
-            .steps { grid-template-columns: 1fr 1fr; }
-            main { padding-top: 48px; }
-        }
-        @media (max-width: 420px) {
-            .nav { align-items: flex-start; flex-direction: column; }
-            .steps { grid-template-columns: 1fr; }
-        }
+        :root { --bg:#080d12; --surface:#101820; --text:#e8edf2; --muted:#98a5b1; --accent:#b4d6c2; --border:#293742; --warning:#e8c98b; }
+        * { box-sizing:border-box; margin:0; padding:0; }
+        body { background:var(--bg); color:var(--text); font:16px/1.7 Arial,Helvetica,sans-serif; }
+        a { color:inherit; text-decoration:none; }
+        a:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
+        .skip-link { position:absolute; left:12px; top:-60px; z-index:1000; padding:10px 14px; background:var(--accent); color:#08120e; font-weight:700; }
+        .skip-link:focus { top:12px; }
+        .wrap { width:min(1060px,88%); margin:0 auto; }
+        header { border-bottom:1px solid var(--border); padding:22px 0; }
+        .nav { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+        .brand-logo-link { display:inline-flex; align-items:center; line-height:0; }
+        .brand-logo-link img { display:block; width:64px; height:64px; object-fit:contain; }
+        .back { color:var(--accent); font-size:.9rem; }
+        main { padding:70px 0 90px; }
+        .eyebrow { color:var(--accent); font-size:.72rem; letter-spacing:2.5px; margin-bottom:18px; }
+        h1 { font-size:clamp(2.2rem,5vw,4rem); line-height:1.1; letter-spacing:-1.5px; max-width:800px; }
+        .intro { color:var(--muted); max-width:720px; margin:22px 0 30px; }
+        .notice { border:1px solid #695633; background:#211d15; color:var(--warning); padding:15px 18px; margin:28px 0 42px; font-size:.88rem; }
+        .meta { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:42px; }
+        .meta div,.panel { background:var(--surface); border:1px solid var(--border); padding:20px; }
+        .meta small,.label { display:block; color:var(--muted); font-size:.7rem; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:7px; }
+        .meta strong { font-size:.95rem; font-weight:600; }
+        .status { color:var(--warning); }
+        section { margin-top:42px; }
+        h2 { font-size:1.45rem; margin-bottom:17px; }
+        .panel p { color:var(--muted); margin-top:8px; }
+        .facts { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+        .fact { padding:17px 0; border-bottom:1px solid var(--border); }
+        .fact span { display:block; color:var(--muted); font-size:.78rem; margin-bottom:4px; }
+        .fact strong { font-size:.96rem; font-weight:600; }
+        .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+        .step { background:var(--surface); border-top:2px solid var(--accent); padding:17px; }
+        .step b { display:block; color:var(--accent); font-size:.72rem; letter-spacing:1px; margin-bottom:8px; }
+        .step p { color:var(--muted); font-size:.85rem; }
+        .caution { border-left:3px solid var(--warning); padding:4px 0 4px 18px; color:var(--muted); }
+        footer { border-top:1px solid var(--border); padding:30px 0; color:var(--muted); font-size:.8rem; }
+        @media(max-width:700px) { .meta,.facts { grid-template-columns:1fr; } .steps { grid-template-columns:1fr 1fr; } main { padding-top:48px; } }
+        @media(max-width:420px) { .nav { align-items:flex-start; flex-direction:column; } .steps { grid-template-columns:1fr; } }
     </style>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to main content</a>
-    <header>
-        <div class="wrap nav">
-            <a class="brand brand-logo-link" href="../index.html" aria-label="Maziwa Intelligence home"><img src="../assets/images/maziwa-logo.webp" alt="Maziwa Intelligence"></a>
-            <a class="back" href="../index.html#research">← Back to Maziwa Intelligence</a>
-        </div>
-    </header>
-
+    <header><div class="wrap nav">
+        <a class="brand brand-logo-link" href="../index.html" aria-label="Maziwa Intelligence home"><img src="../assets/images/maziwa-logo.webp" alt="Maziwa Intelligence"></a>
+        <a class="back" href="../index.html#research">← Back to Maziwa Intelligence</a>
+    </div></header>
     <main class="wrap" id="main">
-        <p class="eyebrow">BUSINESS EVENT INTELLIGENCE · SAMPLE 001</p>
-        <h1>Corporate leadership change — illustrative event record</h1>
-        <p class="intro">
-            This sample demonstrates how Maziwa could turn a source document into a structured,
-            reviewable business event. It is a format demonstration, not a report about a real
-            company or an actual event.
-        </p>
-
-        <div class="notice">
-            FICTIONAL DEMONSTRATION — All names, dates, identifiers and source details on this page
-            are invented. No real entity has been monitored or investigated.
-        </div>
-
+        <p class="eyebrow">PROCUREMENT INTELLIGENCE · SAMPLE 001</p>
+        <h1>Road maintenance tender — illustrative record</h1>
+        <p class="intro">This fictional sample demonstrates how Maziwa could turn a procurement notice into a structured, reviewable tender record. It is a format demonstration, not a real tender or an actual procurement opportunity.</p>
+        <div class="notice">FICTIONAL DEMONSTRATION — The buyer, tender reference, dates, source details and all other values below are invented. Do not rely on this page to make a procurement decision.</div>
         <div class="meta">
-            <div><small>Record reference</small><strong>MAZ-DEMO-001</strong></div>
-            <div><small>Event category</small><strong>Corporate governance</strong></div>
+            <div><small>Record reference</small><strong>MAZ-DEMO-TND-001</strong></div>
+            <div><small>Procurement category</small><strong>Works · Road maintenance</strong></div>
             <div><small>Review status</small><strong class="status">Illustrative · not verified</strong></div>
         </div>
-
         <section>
-            <p class="eyebrow">01 / EVENT SUMMARY</p>
+            <p class="eyebrow">01 / TENDER SUMMARY</p>
             <div class="panel">
                 <h2>What was identified?</h2>
-                <p>
-                    A fictional public notice states that Example Holdings Ltd has recorded a
-                    change to one of its director appointments. The notice is represented here
-                    as a hypothetical source record created solely for this demonstration.
-                </p>
+                <p>A fictional procurement notice from Example County Roads Department describes a road maintenance works tender. This hypothetical record is included only to demonstrate the fields a source-backed tender observation could contain.</p>
             </div>
         </section>
-
         <section>
-            <p class="eyebrow">02 / STRUCTURED RECORD</p>
+            <p class="eyebrow">02 / STRUCTURED TENDER RECORD</p>
             <div class="panel facts">
-                <div class="fact"><span>Entity name</span><strong>Example Holdings Ltd (fictional)</strong></div>
-                <div class="fact"><span>Event type</span><strong>Director appointment change</strong></div>
-                <div class="fact"><span>Notice date</span><strong>15 December 2026 (fictional)</strong></div>
-                <div class="fact"><span>Source reference</span><strong>DEMO-NOTICE-001</strong></div>
-                <div class="fact"><span>Entity match</span><strong>Illustrative name-only match</strong></div>
-                <div class="fact"><span>Confidence</span><strong>Not assessed — fictional data</strong></div>
+                <div class="fact"><span>Procuring entity</span><strong>Example County Roads Department (fictional)</strong></div>
+                <div class="fact"><span>Tender reference</span><strong>DEMO/ROADS/001/2026-2027</strong></div>
+                <div class="fact"><span>Tender title</span><strong>Routine road maintenance works (fictional)</strong></div>
+                <div class="fact"><span>Procurement category</span><strong>Works</strong></div>
+                <div class="fact"><span>Publication date</span><strong>15 December 2026 (fictional)</strong></div>
+                <div class="fact"><span>Submission deadline</span><strong>30 January 2027 (fictional)</strong></div>
+                <div class="fact"><span>Source reference</span><strong>DEMO-TENDER-NOTICE-001</strong></div>
+                <div class="fact"><span>Current status</span><strong>Not independently checked</strong></div>
             </div>
         </section>
-
         <section>
             <p class="eyebrow">03 / EVIDENCE & PROVENANCE</p>
             <div class="panel">
                 <h2>Where does the information come from?</h2>
-                <p><strong>Demonstration source:</strong> Fictional notice supplied as a page example.</p>
-                <p><strong>Source identifier:</strong> DEMO-NOTICE-001.</p>
-                <p><strong>Original document:</strong> Not available; no real source document is represented.</p>
-                <p><strong>Integrity record:</strong> No document hash is claimed for this fictional example.</p>
+                <p><strong>Demonstration source:</strong> Fictional procurement notice created for this example.</p>
+                <p><strong>Source identifier:</strong> DEMO-TENDER-NOTICE-001.</p>
+                <p><strong>Original document:</strong> Not available; no real tender document is represented.</p>
+                <p><strong>Integrity record:</strong> No source hash is claimed for this fictional example.</p>
             </div>
         </section>
-
         <section>
             <p class="eyebrow">04 / REVIEW WORKFLOW</p>
             <div class="steps">
-                <div class="step"><b>01 · COLLECT</b><p>Obtain a record from a source whose access and reuse terms permit the intended processing.</p></div>
-                <div class="step"><b>02 · PRESERVE</b><p>Retain the original file, retrieval timestamp and source reference.</p></div>
-                <div class="step"><b>03 · STRUCTURE</b><p>Extract the event fields and normalize names and dates.</p></div>
-                <div class="step"><b>04 · REVIEW</b><p>Check the source and entity match; record uncertainty and corrections.</p></div>
+                <div class="step"><b>01 · ACQUIRE</b><p>Obtain the tender notice from a source whose access and reuse terms permit the intended processing.</p></div>
+                <div class="step"><b>02 · PRESERVE</b><p>Retain the original file, source reference and retrieval timestamp.</p></div>
+                <div class="step"><b>03 · EXTRACT</b><p>Structure the buyer, tender reference, title, category and dates without losing source context.</p></div>
+                <div class="step"><b>04 · REVIEW</b><p>Check the notice, flag amendments and confirm current status with the procuring entity.</p></div>
             </div>
         </section>
-
         <section>
-            <p class="eyebrow">05 / POTENTIAL BUSINESS RELEVANCE</p>
-            <div class="panel">
-                <h2>Why might this matter?</h2>
-                <p>
-                    A verified leadership change may be relevant to an organization's
-                    counterparty records, onboarding checks or periodic company reviews.
-                    Relevance depends on the customer's relationship with the entity and
-                    the applicable review policy.
-                </p>
-            </div>
-        </section>
-
-        <section>
-            <p class="eyebrow">06 / LIMITATIONS</p>
-            <p class="caution">
-                A notice is a signal to review, not proof of misconduct, fraud, financial distress
-                or a change in legal rights. Names can refer to different entities, records can be
-                incomplete or corrected, and material findings require independent confirmation
-                from the appropriate authoritative source.
-            </p>
+            <p class="eyebrow">05 / LIMITATIONS</p>
+            <p class="caution">A published notice does not guarantee that a tender remains open, funded, unchanged or suitable for a supplier. Deadlines may be extended, procurement processes may be cancelled and awards may change. Always confirm the current notice, eligibility requirements and submission details with the procuring entity and authoritative source.</p>
         </section>
     </main>
-
-    <footer>
-        <div class="wrap">
-            <strong>MAZIWA INTELLIGENCE</strong>
-            <p>Independent intelligence research · Kenya</p>
-            <p>Fictional sample for methodology demonstration only · © 2026</p>
-        </div>
-    </footer>
+    <footer><div class="wrap"><strong>MAZIWA INTELLIGENCE</strong><p>Independent intelligence research · Kenya</p><p>Fictional sample for methodology demonstration only · © 2026</p></div></footer>
 </body>
 </html>
