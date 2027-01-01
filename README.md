@@ -4,11 +4,11 @@
 
 Maziwa Intelligence is an independent intelligence research initiative based in Kenya. It explores how fragmented public and otherwise lawfully accessible information can be collected, preserved, structured and reviewed to produce traceable business intelligence.
 
-> **Current status:** Research and development initiative. Maziwa is not currently offering a commercial monitoring service. Any sample reports in this repository are demonstrations, not live alerts or verified claims about real entities.
+> **Current status:** Maziwa is preparing to test a limited, manually researched weekly procurement-opportunity digest with a small group of Kenyan road contractors. This is not an automated or real-time monitoring service and does not claim complete source coverage. Pilot digests will show source references and distinguish confirmed action-critical details, minor unresolved details and opportunities that are not actionable. Scope, price and delivery timing will be agreed before any payment. The sample report in this repository is fictional and is not a live tender digest.
 
 ## Research direction
 
-Our current research direction is **Business Event Intelligence**: identifying events recorded in source documents, organizing the relevant details, preserving provenance and making the evidence easier to review.
+Our current commercial test is **procurement opportunity intelligence for contractors**: identifying potentially relevant opportunities, checking key details against source documents, preserving provenance and making uncertainty visible. The wider research direction remains Business Event Intelligence.
 
 The intended workflow is:
 
@@ -133,6 +133,6 @@ The repository provides issue templates for website defects and research or meth
 
 ## Contributions and enquiries
 
-This is an early-stage research initiative, not an open-source software project. Research discussions, source recommendations and methodological feedback may be sent by email. Code contributions are not accepted by default; any collaboration must be agreed in writing before work is submitted or reused. See [CONTRIBUTING.md](CONTRIBUTING.md) for the collaboration policy.
+This is an early-stage research and pilot initiative, not an open-source software project. Contractor pilot enquiries, source recommendations and methodological feedback may be sent by email. Code contributions are not accepted by default; any collaboration must be agreed in writing before work is submitted or reused. See [CONTRIBUTING.md](CONTRIBUTING.md) for the collaboration policy.
 
 **maziwasecurity@gmail.com**
