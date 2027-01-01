@@ -4,7 +4,7 @@
 
 Maziwa Intelligence is an independent intelligence research initiative based in Kenya. It explores how fragmented public and otherwise lawfully accessible information can be collected, preserved, structured and reviewed to produce traceable business intelligence.
 
-> **Current status:** A limited contractor pilot is in preparation. Maziwa is testing manually researched weekly procurement opportunity digests for a small group of Kenyan contractors. This is not an automated or real-time monitoring service and does not claim complete source coverage. Any paid pilot is scoped and agreed before payment. The sample report in this repository is fictional and is not a live tender digest.
+> **Current status:** Maziwa is preparing to test a limited, manually researched weekly procurement-opportunity digest with a small group of Kenyan road contractors. This is not an automated or real-time monitoring service and does not claim complete source coverage. Pilot digests will show source references and distinguish confirmed action-critical details, minor unresolved details and opportunities that are not actionable. Scope, price and delivery timing will be agreed before any payment. The sample report in this repository is fictional and is not a live tender digest.
 
 ## Research direction
 
